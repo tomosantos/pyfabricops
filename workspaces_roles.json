@@ -1,22 +1,12 @@
 [
-    {
-        "user_uuid": "00000000-0000-0000-0000-0000000000000",
-        "user_type": "User",
-        "role": "Admin"
-    },
-    {
-        "user_uuid": "00000000-0000-0000-0000-0000000000000",
-        "user_type": "Group",
-        "role": "Member"
-    },
-    {
-        "user_uuid": "00000000-0000-0000-0000-0000000000000",
-        "user_type": "ServicePrincipal",
-        "role": "Contributor"
-    },
-    {
-        "user_uuid": "00000000-0000-0000-0000-0000000000000",
-        "user_type": "ServicePrincipalProfile",
-        "role": "Viewer"
-    }
+        {
+            "user_uuid": "8fdfedf0-dec0-42dc-8b1e-9c3d7fbeb4b3",
+            "user_type": "User",
+            "role": "Admin"
+        },
+        {
+            "user_uuid": "0371aee5-62d3-42da-9361-0e2960bff0a0",
+            "user_type": "ServicePrincipal",
+            "role": "Admin"
+        }
 ]

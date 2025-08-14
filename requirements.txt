@@ -1,1 +1,2 @@
-pyfabricops
+pyfabricops==0.1.23
+packaging
