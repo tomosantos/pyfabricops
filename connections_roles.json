@@ -1,0 +1,22 @@
+[
+        {
+            "user_uuid": "8fdfedf0-dec0-42dc-8b1e-9c3d7fbeb4b3",
+            "user_type": "User",
+            "role": "Owner"
+        },
+        {
+            "user_uuid": "00000000-0000-0000-0000-0000000000000",
+            "user_type": "Group",
+            "role": "User"
+        },
+        {
+            "user_uuid": "00000000-0000-0000-0000-0000000000000",
+            "user_type": "ServicePrincipal",
+            "role": "UserWithReshare"
+        },
+        {
+            "user_uuid": "00000000-0000-0000-0000-0000000000000",
+            "user_type": "ServicePrincipalProfile",
+            "role": "UserWithReshare"
+        }
+    ]

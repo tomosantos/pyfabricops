@@ -1,0 +1,22 @@
+[
+    {
+        "user_uuid": "00000000-0000-0000-0000-0000000000000",
+        "user_type": "User",
+        "role": "Admin"
+    },
+    {
+        "user_uuid": "00000000-0000-0000-0000-0000000000000",
+        "user_type": "Group",
+        "role": "Member"
+    },
+    {
+        "user_uuid": "00000000-0000-0000-0000-0000000000000",
+        "user_type": "ServicePrincipal",
+        "role": "Contributor"
+    },
+    {
+        "user_uuid": "00000000-0000-0000-0000-0000000000000",
+        "user_type": "ServicePrincipalProfile",
+        "role": "Viewer"
+    }
+]
